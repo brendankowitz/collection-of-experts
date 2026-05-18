@@ -9,7 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@azure/msal-browser": "^5.10.0",
+    "@azure/msal-browser": "^5.10.1",
     "clsx": "^2.1.0",
     "lucide-react": "^0.460.0",
     "react": "^19.0.0",
